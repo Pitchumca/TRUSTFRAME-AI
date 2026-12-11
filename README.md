@@ -282,14 +282,21 @@ Outside Claude, the page runs in **demo mode**: the built-in sample article and 
 - [ ] Exportable trust report (PDF) and audit trail of approved changes
 - [ ] Browser extension and CMS plug-ins (WordPress, LinkedIn)
 
-Team
-Role	Name	Designation
-Team Lead	Dr. S. Pitchumani Angayarkanni	Professor, Department of CSE
-Teammate	Dr. S. Balakrishnan	Professor & Head, Department of CSE
-Teammate	Dr. France	Assistant Professor, Department of CSE
-Teammate	Mr. Sairam R	Department of CSE
+## Team
 
-Department of Computer Science and Engineering Aarupadai Veedu Institute of Technology (AVIT), Vinayaka Mission's Research Foundation (Deemed University), Chennai, Tamil Nadu, India
+| Role | Name | Designation |
+|---|---|---|
+| Team Lead | **Dr. S. Pitchumani Angayarkanni** | Professor, Department of CSE |
+| Teammate | **Dr. S. Balakrishnan** | Professor & Head, Department of CSE |
+| Teammate | **Dr. France** | Assistant Professor, Department of CSE |
+| Teammate | **Mr. Sairam R** | Department of CSE |
+
+Department of Computer Science and Engineering
+Aarupadai Veedu Institute of Technology (AVIT), Vinayaka Mission's Research Foundation (Deemed University), Chennai, Tamil Nadu, India
+
+---
+
+*TrustFrame AI aims not to generate more content, but to help people publish content that is more credible, responsible and trustworthy.*
 
 ---
 
